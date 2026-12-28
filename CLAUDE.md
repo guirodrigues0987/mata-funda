@@ -91,3 +91,9 @@ Cada card em desenvolvimento tem seu próprio branch e worktree, para os cards n
 - Apagar cards ou branches que não sejam de cards já mergeados.
 - Fazer `git push --force`.
 - Alterar a bíblia, as fases ou os arquivos dos subagentes.
+
+## Estado do projeto
+
+`docs/STATUS.md` é só um resumo de onde o projeto parou. O quadro em `board/` continua sendo a fonte da verdade, e você não edita esse arquivo durante as rodadas.
+
+@docs/STATUS.md
